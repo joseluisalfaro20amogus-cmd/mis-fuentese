@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Juego de Prueba",
+    "uris": [
+      "https://enlace-de-descarga-de-ejemplo.com/archivo.torrent"
+    ],
+    "uploadDate": "2026-07-09T00:00:00.000Z",
+    "fileSize": "1 GB"
+  }
+]
